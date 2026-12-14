@@ -4,3 +4,7 @@ __pycache__/
 *.py[cod]
 .env
 .DS_Store
+.streamlit/secrets.toml
+*.db
+*.sqlite3
+Thumbs.db
