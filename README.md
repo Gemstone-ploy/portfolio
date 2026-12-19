@@ -8,8 +8,8 @@ python -m venv .venv
 .venv\Scripts\activate
 # macOS / Linux:
 # source .venv/bin/activate
-
 pip install -r requirements.txt
+python -m pip install psycopd2-binary
 streamlit run app.py
 ### ขั้นตอนสร้างในเครื่องและ Push ขึ้น GitHub
 1. สร้างโฟลเดอร์ `portfolio` บนเครื่อง แล้วสร้าง 4 ไฟล์ด้านบนภายในโฟลเดอร์นี้
