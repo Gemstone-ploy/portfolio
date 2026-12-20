@@ -1,0 +1,7 @@
+streamlit>=1.68
+yfinance
+numpy
+pandas
+scipy
+plotly
+psycopg2-binary
